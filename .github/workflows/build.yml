@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract GimbalCam_v2.zip
-        run: unzip -o -q GimbalCam_v12.zip
+        run: unzip -o -q GimbalCam_v14.zip
 
       - name: Write Gradle project files
         run: |
